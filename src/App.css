@@ -1,0 +1,77 @@
+body, html, #root {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #a1c4fd, #c2e9fb);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.app {
+  text-align: center;
+  background: #ffffff;
+  padding: 3rem 4rem;
+  border-radius: 25px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  max-width: 400px;
+  width: 90%;
+}
+
+h1 {
+  font-size: 2.2rem;
+  color: #333;
+  margin-bottom: 1rem;
+}
+
+.count {
+  font-size: 6rem;
+  font-weight: bold;
+  color: #333;
+  margin: 1.5rem 0 2rem;
+}
+
+.buttons {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+}
+
+/* 🩵 Softer button color */
+.btn {
+  background-color: #89cff0; /* light sky blue */
+  border: none;
+  color: white;
+  font-size: 4rem;
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+}
+
+.btn:hover {
+  background-color: #6bb8e2; /* slightly darker on hover */
+  transform: scale(1.1);
+}
+
+@media (max-width: 480px) {
+  .app {
+    padding: 2rem;
+  }
+
+  .count {
+    font-size: 4rem;
+  }
+
+  .btn {
+    width: 120px;
+    height: 120px;
+    font-size: 3rem;
+  }
+}
