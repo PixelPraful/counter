@@ -1,19 +1,18 @@
-import { useState } from "react";
-import "./App.css";
+  import { useState } from "react";
+  import "./App.css";
 
-function App() {
-  const [count, setCount] = useState(0);
+  function App() {
+    const [count, setCount] = useState(0);
 
-  return (
-    <div className="app">
-      <h1>Counter</h1>
-      <div className="count">{count}</div>
-      <div className="buttons">
-        <button className="btn" onClick={() => setCount(count - 1)}>-</button>
-        <button className="btn" onClick={() => setCount(count + 1)}>+</button>
+    return (
+      <div className="app">
+        <div className="count">{count}</div>
+        <div className="buttons">
+          <button className="btn" onClick={() => setCount(count - 1)}>-</button>
+          <button className="btn" onClick={() => setCount(count + 1)}>+</button>
+        </div>
       </div>
-    </div>
-  );
-}
+    );
+  }
 
-export default App;
+  export default App;

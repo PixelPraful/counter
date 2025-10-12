@@ -3,7 +3,7 @@ body, html, #root {
   padding: 0;
   height: 100%;
   font-family: 'Poppins', sans-serif;
-  background: linear-gradient(135deg, #a1c4fd, #c2e9fb);
+  background: linear-gradient(135deg, #0d1b2a, #1b263b, #415a77);
   display: flex;
   justify-content: center;
   align-items: center;
@@ -11,53 +11,47 @@ body, html, #root {
 
 .app {
   text-align: center;
-  background: #ffffff;
-  padding: 3rem 4rem;
+  background: #1e2a38;
+  padding: 3rem 3rem;
   border-radius: 25px;
-  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
   max-width: 400px;
   width: 90%;
 }
 
 h1 {
   font-size: 2.2rem;
-  color: #333;
+  color: #dce3f0;
   margin-bottom: 1rem;
 }
 
 .count {
   font-size: 6rem;
   font-weight: bold;
-  color: #333;
-  margin: 1.5rem 0 2rem;
+  color: #74c0fc;
+  margin: 0 0 3rem;
 }
 
 .buttons {
   display: flex;
   justify-content: center;
-  gap: 2rem;
+  gap: 3rem;
 }
 
-/* 🩵 Softer button color */
 .btn {
-  background-color: #89cff0; /* light sky blue */
+  background-color: #2b3a4e;
   border: none;
-  color: white;
-  font-size: 4rem;
+  color: #74c0fc;
+  font-size: 3rem;
   width: 120px;
   height: 120px;
   border-radius: 50%;
   cursor: pointer;
-  transition: all 0.2s ease-in-out;
+  transition: all 0.25s ease-in-out;
   display: flex;
   align-items: center;
   justify-content: center;
-  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
-}
-
-.btn:hover {
-  background-color: #6bb8e2; /* slightly darker on hover */
-  transform: scale(1.1);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
 }
 
 @media (max-width: 480px) {
