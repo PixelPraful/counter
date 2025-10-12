@@ -11,10 +11,10 @@ body, html, #root {
 
 .app {
   text-align: center;
-  background: #1e2a38;
+  /* background: #1e2a38; */
   padding: 3rem 3rem;
   border-radius: 25px;
-  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+  /* box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4); */
   max-width: 400px;
   width: 90%;
 }
@@ -28,7 +28,7 @@ h1 {
 .count {
   font-size: 6rem;
   font-weight: bold;
-  color: #74c0fc;
+  color: #2b3a4e;
   margin: 0 0 3rem;
 }
 
@@ -41,7 +41,7 @@ h1 {
 .btn {
   background-color: #2b3a4e;
   border: none;
-  color: #74c0fc;
+  color: #1e2a38;
   font-size: 3rem;
   width: 120px;
   height: 120px;
